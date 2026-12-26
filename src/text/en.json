@@ -1,0 +1,261 @@
+{
+  "introTitle": "Your two YouTube accounts in one window",
+  "introSteps": [
+    [
+      "Drag, done",
+      "Move your channels from one account to the other. Changed your mind? Undo it."
+    ],
+    [
+      "Everything stays on this Mac",
+      "Your channel list and Google key are kept on this computer. We can’t see them either."
+    ],
+    [
+      "Four buttons at Google",
+      "Press these in order on the pages that open. Once per account, about three minutes."
+    ]
+  ],
+  "introAllow": "Allow",
+  "introStart": "Connect my first account",
+  "introLook": "Let me look around first",
+  "how": "How does it work?",
+  "steps": [
+    "Prepare",
+    "Allow",
+    "Done"
+  ],
+  "whySecond": "Google asks for this once per account. In return, each account gets its own daily allowance.",
+  "first": "Connect your first account",
+  "second": "Connect your second account",
+  "intro": "Once per account, about three minutes. Your information stays on this computer.",
+  "connect": "Connect to Google",
+  "again": "Connect again",
+  "retryLoad": "Try again",
+  "cancel": "Cancel",
+  "pageOpen": "Google’s page is open",
+  "step1": "Choose the account you use on YouTube",
+  "step2": "Tick the box, then press this",
+  "step3": "Last, press this",
+  "waiting": "I’ll continue by myself when the file arrives.",
+  "pick": "Choose the file myself",
+  "allow": "Now give permission",
+  "allowText": "In the page that opened in your browser, choose the same account, tick all the boxes and continue. You do this once.",
+  "allowChange": "Allow changes",
+  "allowChangeText": "To add and remove channels, this account has to allow it once. Tick the boxes on the page that opened.",
+  "privacy": "Privacy",
+  "privacyTitle": "Your information stays with you",
+  "privacyFacts": [
+    [
+      "Your Google password",
+      "You sign in to Google in your own browser. The app never sees your password."
+    ],
+    [
+      "Kept on this Mac",
+      "Your Google connection is locked with a key that never leaves this Mac. Your backups are only here too."
+    ],
+    [
+      "Your other passwords",
+      "The app does not look at your saved passwords."
+    ],
+    [
+      "Where it connects",
+      "Only Google and YouTube."
+    ],
+    [
+      "No tracking",
+      "No ads, no usage tracking and no server of ours."
+    ]
+  ],
+  "opening": "Opening your accounts",
+  "openingText": "Ready in a moment.",
+  "loading": "Getting your channels",
+  "enabling": "One last button",
+  "enableStep": "Press this on the Google page that opened",
+  "enableAccount": "If the page shows an error, choose this account at the top right",
+  "enableWait": "I’ll continue by myself once you press it. It can take a minute or two.",
+  "openAgain": "Open the page again",
+  "openEnable": "Turn on YouTube access",
+  "refresh": "Refresh",
+  "disconnect": "Disconnect",
+  "search": "Search channels",
+  "compare": "Compare",
+  "all": "All",
+  "only": "Only here",
+  "both": "In both",
+  "selectAll": "Select all",
+  "clear": "Clear selection",
+  "inBoth": "In both accounts",
+  "count": {
+    "one": "{n} channel",
+    "other": "{n} channels"
+  },
+  "left": {
+    "one": "{n} change left today",
+    "other": "{n} changes left today"
+  },
+  "spends": "This uses {n}, {rest} will be left",
+  "spendsNone": "This uses none from here",
+  "cost": "Changes it uses",
+  "undoCost": {
+    "one": "Undoing uses {n} change.",
+    "other": "Undoing uses {n} changes."
+  },
+  "todayAt": "today at {time}",
+  "tomorrowAt": "tomorrow at {time}",
+  "noneLeft": "Not enough changes today",
+  "renews": "New changes: {when}.",
+  "whatLeft": "What are daily changes?",
+  "leftTitle": "Each account gets about 200 changes a day",
+  "leftRules": [
+    "Adding a channel: 1 from the account that gets it",
+    "Removing a channel: 1 from the account that loses it",
+    "Moving: 1 from each account"
+  ],
+  "leftShared": "These two accounts use the same Google project, so they share one allowance.",
+  "leftSource": "Google gives this allowance. The app counts its own changes. If Google says it is used up earlier, this drops to zero too.",
+  "leftGoogle": "Open Google’s own count",
+  "noMatch": "No matching channels",
+  "noMatchText": "Clear the search or choose “All”.",
+  "empty": "This account is empty",
+  "emptyText": "Select channels on the other side. You’ll see here right away where they will land.",
+  "hello": "Connect your accounts. Your channels will appear side by side.",
+  "hint": "Select channels, then drag them to the other side.",
+  "sync": "Make both the same",
+  "syncDiff": {
+    "one": "{n} channel is in only one account.",
+    "other": "{n} channels are in only one account."
+  },
+  "syncAsk": {
+    "one": "missing channel will be added. Both accounts will match and nothing is removed.",
+    "other": "missing channels will be added. Both accounts will match and nothing is removed."
+  },
+  "syncGo": "Make the same",
+  "picked": "selected",
+  "mode": "How to transfer",
+  "copy": "Copy",
+  "move": "Move",
+  "copyGo": "Copy {n}",
+  "moveGo": "Move {n}",
+  "allThere": "All already there",
+  "limited": "Today covers {n}. The other {rest} stay selected, new changes: {when}.",
+  "stays": "They stay in both accounts.",
+  "leaves": "They leave {who}.",
+  "allowWait": "Waiting for your permission at Google. It starts by itself once you allow it.",
+  "otherBusy": "Your other account is getting ready.",
+  "needOther": "Connect your other account to transfer.",
+  "drop": "Unsubscribe",
+  "dropAsk": {
+    "one": "subscription will be removed from {who}. A backup is saved first.",
+    "other": "subscriptions will be removed from {who}. A backup is saved first."
+  },
+  "moveAsk": {
+    "one": "channel will be added to {to}, then removed from {from}. A backup is saved first.",
+    "other": "channels will be added to {to}, then removed from {from}. A backup is saved first."
+  },
+  "disconnectAsk": "{who} will be removed from this computer and its Google permission withdrawn. Your subscriptions stay as they are.",
+  "running": {
+    "copy": "Copying",
+    "move": "Moving",
+    "drop": "Unsubscribing",
+    "sync": "Matching both ways",
+    "undo": "Undoing"
+  },
+  "finished": {
+    "copy": "copied",
+    "move": "moved",
+    "drop": "unsubscribed",
+    "sync": "added",
+    "undo": "undone"
+  },
+  "paused": "Paused",
+  "starting": "Starting",
+  "okLast": "{name} done",
+  "pause": "Pause",
+  "resume": "Continue",
+  "stop": "Stop",
+  "undo": "Undo",
+  "done": "Done",
+  "waitTitle": "Today’s changes are used up",
+  "waitText": {
+    "one": "{n} channel is next. New changes: {when}. Continues by itself while the app is open.",
+    "other": "{n} channels are next. New changes: {when}. Continues by itself while the app is open."
+  },
+  "stuck": "{n} stuck",
+  "retry": "Try the stuck ones again",
+  "noUndo": "Not enough changes left today to undo, or an account is not connected",
+  "reason": {
+    "channel-gone": "channel closed",
+    "no-answer": "YouTube did not answer",
+    "refused": "YouTube refused",
+    "unknown": "result unclear"
+  },
+  "blocked": {
+    "signin": "An account’s connection has ended. Connect it again, then continue.",
+    "permission": "The account hasn’t allowed changes. Continuing opens the permission page.",
+    "offline": "YouTube can’t be reached. It continues by itself when the connection is back.",
+    "api-disabled": "YouTube access is off in the Google project. Turn it on, wait a minute, continue.",
+    "youtube-limit": "YouTube isn’t accepting more changes right now. Wait a while, then continue.",
+    "storage": "Progress can’t be written to disk. Free some space, then continue.",
+    "no-channel": "One account has no YouTube channel yet. Create one at youtube.com with that account, then continue."
+  },
+  "errors": {
+    "file-invalid": "That isn’t Google’s key file. Choose the one you got from “Download JSON”.",
+    "file-web-client": "The key is a “Web application”. On Google’s page choose “Desktop app” and download again.",
+    "download-blocked": "I can’t read your Downloads folder. Choose the file yourself.",
+    "signin-cancelled": "Permission wasn’t given. Try again when you’re ready.",
+    "signin-timeout": "The permission page waited too long. Try again.",
+    "signin-failed": "Google sign-in didn’t finish. Try again.",
+    "wrong-google-account": "A different Google account was chosen. Choose the one you did the setup with.",
+    "same-account": "This account is already on the other side. Choose another one.",
+    "permission-missing": "One of the permission boxes wasn’t ticked. Try again and tick all of them.",
+    "signin-expired": "The Google connection has ended. Connect again.",
+    "api-disabled": "YouTube access is off in the Google project. Press “Turn on YouTube access” and I’ll wait for the rest.",
+    "offline": "YouTube can’t be reached. Check your internet connection.",
+    "youtube-limit": "YouTube’s limit for today is reached. Try again later.",
+    "youtube-error": "YouTube gave an unexpected answer. Try again.",
+    "storage": "What was saved on this Mac could not be opened or written. Check that the disk has space, then connect again.",
+    "busy": "Let the current job finish first.",
+    "nothing-to-do": "There is nothing to change.",
+    "bad-request": "That isn’t possible right now.",
+    "no-channel": "This account has no YouTube channel yet. Create one at youtube.com, then try again.",
+    "no-allowance": "Not enough changes left today."
+  },
+  "foot": "Not affiliated with Google or YouTube.",
+  "side": {
+    "A": "Left account",
+    "B": "Right account"
+  },
+  "transfer": "Transfer",
+  "close": "Close",
+  "mac": {
+    "about": "About ListSubscribe",
+    "backups": "Show Backups",
+    "hide": "Hide ListSubscribe",
+    "hideOthers": "Hide Others",
+    "quit": "Quit ListSubscribe",
+    "edit": "Edit",
+    "undo": "Undo",
+    "redo": "Redo",
+    "cut": "Cut",
+    "copy": "Copy",
+    "paste": "Paste",
+    "selectAll": "Select All",
+    "language": "Language",
+    "window": "Window",
+    "minimize": "Minimize",
+    "zoom": "Zoom",
+    "fullScreen": "Enter Full Screen",
+    "close": "Close",
+    "trashTitle": "Move the downloaded key file to the Trash?",
+    "trashText": "It is no longer needed. The key is stored encrypted on this Mac.",
+    "trashYes": "Move to Trash",
+    "trashNo": "Keep It"
+  },
+  "page": {
+    "given": "Permission given",
+    "givenText": "ListSubscribe continues by itself. You can close this tab.",
+    "refused": "Permission was not given",
+    "refusedText": "Go back to ListSubscribe and try again.",
+    "bad": "This link is not valid",
+    "badText": "Go back to ListSubscribe."
+  }
+}

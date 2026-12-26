@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs><clipPath id="k4"><rect x="100" y="100" width="824" height="824" rx="190"/></clipPath>
+<linearGradient id="lm4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff8df"/><stop offset="1" stop-color="#f0dfa8"/></linearGradient>
+<linearGradient id="aq4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a5e2e3"/><stop offset="1" stop-color="#62b9bf"/></linearGradient>
+<linearGradient id="rv4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d5a68"/><stop offset="1" stop-color="#0d313a"/></linearGradient>
+<linearGradient id="co4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a78"/><stop offset="1" stop-color="#f4513f"/></linearGradient>
+<linearGradient id="ed4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".75"/><stop offset=".5" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<filter id="s4" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#06222a" flood-opacity=".42"/></filter></defs>
+<g clip-path="url(#k4)"><rect x="100" y="100" width="824" height="824" fill="url(#aq4)"/><circle cx="512" cy="372" r="104" fill="url(#co4)"/><g filter="url(#s4)"><path d="M512 330L690 590H334Z" fill="#fffdf4"/><path d="M512 330L690 590H512Z" fill="#e9dcb4"/><path d="M196 540L334 590H690L828 540L716 752H308Z" fill="url(#lm4)"/><path d="M512 590H690L828 540L716 752H512Z" fill="#e6d598"/></g>
+<path d="M90 724C160 676 230 676 300 724S440 772 512 724S654 676 724 724S866 772 940 724V940H90Z" fill="url(#rv4)"/><path d="M90 834C160 792 230 792 300 834S440 876 512 834S654 792 724 834S866 876 940 834" fill="none" stroke="#85ced1" stroke-width="20" opacity=".55"/></g><rect x="104" y="104" width="816" height="816" rx="186" fill="none" stroke="url(#ed4)" stroke-width="8"/></svg>

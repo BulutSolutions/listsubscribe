@@ -1,0 +1,297 @@
+{
+  "introTitle": "I tuoi due account YouTube in una sola finestra",
+  "introSteps": [
+    [
+      "Trascina ed è fatta",
+      "Sposta i tuoi canali da un account all’altro. Hai cambiato idea? Annulla."
+    ],
+    [
+      "Tutto resta su questo Mac",
+      "L’elenco dei canali e la tua chiave Google restano su questo computer. Nemmeno noi possiamo vederli."
+    ],
+    [
+      "Quattro pulsanti su Google",
+      "Fai clic su questi, in ordine, nelle pagine che si aprono. Una volta per account, circa tre minuti."
+    ]
+  ],
+  "introAllow": "Consenti",
+  "introStart": "Collega il mio primo account",
+  "introLook": "Prima do un’occhiata",
+  "how": "Come funziona?",
+  "steps": [
+    "Prepara",
+    "Consenti",
+    "Fatto"
+  ],
+  "whySecond": "Google lo chiede una volta per account. In cambio, ogni account ha le sue modifiche giornaliere.",
+  "first": "Collega il tuo primo account",
+  "second": "Collega il tuo secondo account",
+  "intro": "Una volta per account, circa tre minuti. Le tue informazioni restano su questo computer.",
+  "connect": "Collega a Google",
+  "again": "Collega di nuovo",
+  "retryLoad": "Riprova",
+  "cancel": "Annulla",
+  "pageOpen": "La pagina di Google è aperta",
+  "step1": "Scegli l’account che usi su YouTube",
+  "step2": "Spunta la casella, poi fai clic qui",
+  "step3": "Per finire, fai clic qui",
+  "waiting": "Quando arriva il file, l’app continua da sola.",
+  "pick": "Scelgo io il file",
+  "allow": "Ora dai il permesso",
+  "allowText": "Nella pagina che si è aperta nel browser, scegli lo stesso account, spunta tutte le caselle e continua. Si fa una volta sola.",
+  "allowChange": "Consenti le modifiche",
+  "allowChangeText": "Per aggiungere e togliere canali, questo account deve consentirlo una volta. Spunta le caselle nella pagina che si è aperta.",
+  "privacy": "Privacy",
+  "privacyTitle": "Le tue informazioni restano con te",
+  "privacyFacts": [
+    [
+      "La tua password di Google",
+      "Accedi a Google nel tuo browser. L’app non vede mai la tua password."
+    ],
+    [
+      "Cosa resta su questo Mac",
+      "Il collegamento a Google è protetto da una chiave che non lascia mai questo Mac. Anche i tuoi backup sono solo qui."
+    ],
+    [
+      "Le altre tue password",
+      "L’app non guarda le password che hai salvato."
+    ],
+    [
+      "A cosa si collega",
+      "Solo a Google e YouTube."
+    ],
+    [
+      "Nessun tracciamento",
+      "Niente pubblicità, niente tracciamento e nessun server nostro."
+    ]
+  ],
+  "opening": "Apro i tuoi account",
+  "openingText": "Pronto tra un attimo.",
+  "loading": "Carico i tuoi canali",
+  "enabling": "Un ultimo pulsante",
+  "enableStep": "Fai clic qui nella pagina di Google che si è aperta",
+  "enableAccount": "Se la pagina mostra un errore, scegli questo account in alto a destra",
+  "enableWait": "Dopo il clic l’app continua da sola. Può volerci un minuto o due.",
+  "openAgain": "Apri di nuovo la pagina",
+  "openEnable": "Attiva l’accesso a YouTube",
+  "refresh": "Aggiorna",
+  "disconnect": "Scollega",
+  "search": "Cerca canali",
+  "compare": "Confronta",
+  "all": "Tutti",
+  "only": "Solo qui",
+  "both": "In entrambi",
+  "selectAll": "Seleziona tutto",
+  "clear": "Deseleziona",
+  "inBoth": "In entrambi gli account",
+  "count": {
+    "one": "{n} canale",
+    "many": "{n} canali",
+    "other": "{n} canali"
+  },
+  "left": {
+    "one": "Oggi resta {n} modifica",
+    "many": "Oggi restano {n} modifiche",
+    "other": "Oggi restano {n} modifiche"
+  },
+  "spends": "Ne usa {n} e ne lascia {rest}",
+  "spendsNone": "Qui non ne usa nessuna",
+  "cost": "Modifiche usate",
+  "undoCost": {
+    "one": "Annullare usa {n} modifica.",
+    "many": "Annullare usa {n} modifiche.",
+    "other": "Annullare usa {n} modifiche."
+  },
+  "todayAt": "oggi alle {time}",
+  "tomorrowAt": "domani alle {time}",
+  "noneLeft": "Oggi non restano abbastanza modifiche",
+  "renews": "Nuove modifiche: {when}.",
+  "whatLeft": "Cosa sono le modifiche giornaliere?",
+  "leftTitle": "Ogni account ha circa 200 modifiche al giorno",
+  "leftRules": [
+    "Aggiungere un canale: 1 dall’account che lo riceve",
+    "Togliere un canale: 1 dall’account che lo perde",
+    "Spostare: 1 da ogni account"
+  ],
+  "leftShared": "Questi due account usano lo stesso progetto Google, quindi condividono le modifiche giornaliere.",
+  "leftSource": "Queste modifiche le concede Google. L’app conta quelle che fa lei. Se Google dice prima che sono finite, anche qui vedrai zero.",
+  "leftGoogle": "Apri il contatore di Google",
+  "noMatch": "Nessun canale trovato",
+  "noMatchText": "Cancella la ricerca o scegli “Tutti”.",
+  "empty": "Questo account è vuoto",
+  "emptyText": "Seleziona dei canali dall’altra parte. Qui vedrai subito dove finiranno.",
+  "hello": "Collega i tuoi account. I tuoi canali appariranno fianco a fianco.",
+  "hint": "Seleziona i canali, poi trascinali dall’altra parte.",
+  "sync": "Rendi uguali i due account",
+  "syncDiff": {
+    "one": "{n} canale è in un solo account.",
+    "many": "{n} canali sono in un solo account.",
+    "other": "{n} canali sono in un solo account."
+  },
+  "syncAsk": {
+    "one": "canale mancante verrà aggiunto. I due account saranno uguali e non verrà tolto nulla.",
+    "many": "canali mancanti verranno aggiunti. I due account saranno uguali e non verrà tolto nulla.",
+    "other": "canali mancanti verranno aggiunti. I due account saranno uguali e non verrà tolto nulla."
+  },
+  "syncGo": "Rendi uguali",
+  "picked": {
+    "one": "selezionato",
+    "many": "selezionati",
+    "other": "selezionati"
+  },
+  "mode": "Come trasferire",
+  "copy": "Copia",
+  "move": "Sposta",
+  "copyGo": "Copia {n}",
+  "moveGo": "Sposta {n}",
+  "allThere": "Sono già tutti lì",
+  "limited": "Le modifiche di oggi bastano per {n}. Il resto ({rest}) rimane selezionato. Nuove modifiche: {when}.",
+  "stays": "Restano in entrambi gli account.",
+  "leaves": "Vengono tolti da {who}.",
+  "allowWait": "Aspetto il tuo permesso su Google. Appena lo dai, si parte subito.",
+  "otherBusy": "L’altro tuo account è quasi pronto.",
+  "needOther": "Collega l’altro tuo account per trasferire.",
+  "drop": "Annulla iscrizione",
+  "dropAsk": {
+    "one": "iscrizione verrà tolta da {who}. Prima viene salvato un backup.",
+    "many": "iscrizioni verranno tolte da {who}. Prima viene salvato un backup.",
+    "other": "iscrizioni verranno tolte da {who}. Prima viene salvato un backup."
+  },
+  "moveAsk": {
+    "one": "canale verrà aggiunto a {to}, poi tolto da {from}. Prima viene salvato un backup.",
+    "many": "canali verranno aggiunti a {to}, poi tolti da {from}. Prima viene salvato un backup.",
+    "other": "canali verranno aggiunti a {to}, poi tolti da {from}. Prima viene salvato un backup."
+  },
+  "disconnectAsk": "{who} verrà tolto da questo computer e il suo permesso Google verrà revocato. Le tue iscrizioni restano come sono.",
+  "running": {
+    "copy": "Copio",
+    "move": "Sposto",
+    "drop": "Annullo le iscrizioni",
+    "sync": "Rendo uguali",
+    "undo": "Annullo"
+  },
+  "finished": {
+    "copy": {
+      "one": "canale copiato",
+      "many": "canali copiati",
+      "other": "canali copiati"
+    },
+    "move": {
+      "one": "canale spostato",
+      "many": "canali spostati",
+      "other": "canali spostati"
+    },
+    "drop": {
+      "one": "iscrizione annullata",
+      "many": "iscrizioni annullate",
+      "other": "iscrizioni annullate"
+    },
+    "sync": {
+      "one": "canale aggiunto",
+      "many": "canali aggiunti",
+      "other": "canali aggiunti"
+    },
+    "undo": {
+      "one": "canale come prima",
+      "many": "canali come prima",
+      "other": "canali come prima"
+    }
+  },
+  "paused": "In pausa",
+  "starting": "Si parte",
+  "okLast": "{name}: fatto",
+  "pause": "Pausa",
+  "resume": "Continua",
+  "stop": "Interrompi",
+  "undo": "Annulla",
+  "done": "Fine",
+  "waitTitle": "Le modifiche di oggi sono finite",
+  "waitText": {
+    "one": "Manca {n} canale. Nuove modifiche: {when}. Se l’app è aperta, continua da sola.",
+    "many": "Mancano {n} canali. Nuove modifiche: {when}. Se l’app è aperta, continua da sola.",
+    "other": "Mancano {n} canali. Nuove modifiche: {when}. Se l’app è aperta, continua da sola."
+  },
+  "stuck": {
+    "one": "{n} canale non riuscito",
+    "many": "{n} canali non riusciti",
+    "other": "{n} canali non riusciti"
+  },
+  "retry": "Riprova quelli non riusciti",
+  "noUndo": "Oggi non restano abbastanza modifiche per annullare, oppure un account non è collegato",
+  "reason": {
+    "channel-gone": "canale chiuso",
+    "no-answer": "YouTube non ha risposto",
+    "refused": "YouTube ha rifiutato",
+    "unknown": "esito incerto"
+  },
+  "blocked": {
+    "signin": "Il collegamento di un account è scaduto. Collegalo di nuovo, poi continua.",
+    "permission": "L’account non ha consentito le modifiche. Se continui, si apre la pagina dei permessi.",
+    "offline": "YouTube non è raggiungibile. Quando torna la connessione, l’app continua da sola.",
+    "api-disabled": "L’accesso a YouTube è disattivato nel progetto Google. Attivalo, aspetta un minuto e continua.",
+    "youtube-limit": "Per ora YouTube non accetta altre modifiche. Aspetta un po’, poi continua.",
+    "storage": "Non riesco a salvare i progressi sul disco. Libera un po’ di spazio, poi continua.",
+    "no-channel": "Un account non ha ancora un canale YouTube. Creane uno su youtube.com con quell’account, poi continua."
+  },
+  "errors": {
+    "file-invalid": "Questo non è il file della chiave di Google. Scegli quello scaricato con “Download JSON”.",
+    "file-web-client": "La chiave è di tipo “Web application”. Nella pagina di Google scegli “Desktop app” e scaricala di nuovo.",
+    "download-blocked": "Non riesco a leggere la cartella Download. Scegli tu il file.",
+    "signin-cancelled": "Il permesso non è stato dato. Riprova quando vuoi.",
+    "signin-timeout": "La pagina dei permessi ha aspettato troppo. Riprova.",
+    "signin-failed": "L’accesso a Google non è stato completato. Riprova.",
+    "wrong-google-account": "È stato scelto un altro account Google. Scegli quello usato per la preparazione.",
+    "same-account": "Questo account è già dall’altra parte. Scegline un altro.",
+    "permission-missing": "Una delle caselle dei permessi non è stata spuntata. Riprova e spuntale tutte.",
+    "signin-expired": "Il collegamento a Google è scaduto. Collega di nuovo.",
+    "api-disabled": "L’accesso a YouTube è disattivato nel progetto Google. Fai clic su “Attiva l’accesso a YouTube”, al resto penso io.",
+    "offline": "YouTube non è raggiungibile. Controlla la connessione a internet.",
+    "youtube-limit": "Il limite di YouTube per oggi è stato raggiunto. Riprova più tardi.",
+    "youtube-error": "YouTube ha dato una risposta inattesa. Riprova.",
+    "storage": "Non riesco ad aprire o salvare i dati su questo Mac. Controlla che ci sia spazio sul disco, poi collega di nuovo.",
+    "busy": "Prima lascia finire l’operazione in corso.",
+    "nothing-to-do": "Non c’è nulla da modificare.",
+    "bad-request": "Al momento non è possibile.",
+    "no-channel": "Questo account non ha ancora un canale YouTube. Creane uno su youtube.com, poi riprova.",
+    "no-allowance": "Oggi non restano abbastanza modifiche."
+  },
+  "foot": "Non affiliata a Google o YouTube.",
+  "side": {
+    "A": "Account a sinistra",
+    "B": "Account a destra"
+  },
+  "transfer": "Trasferimento",
+  "close": "Chiudi",
+  "mac": {
+    "about": "Informazioni su ListSubscribe",
+    "backups": "Mostra backup",
+    "hide": "Nascondi ListSubscribe",
+    "hideOthers": "Nascondi altre",
+    "quit": "Esci da ListSubscribe",
+    "edit": "Modifica",
+    "undo": "Annulla",
+    "redo": "Ripeti",
+    "cut": "Taglia",
+    "copy": "Copia",
+    "paste": "Incolla",
+    "selectAll": "Seleziona tutto",
+    "language": "Lingua",
+    "window": "Finestra",
+    "minimize": "Contrai",
+    "zoom": "Ridimensiona",
+    "fullScreen": "Attiva modalità a tutto schermo",
+    "close": "Chiudi",
+    "trashTitle": "Spostare nel Cestino il file della chiave scaricato?",
+    "trashText": "Non serve più. La chiave è salvata e cifrata su questo Mac.",
+    "trashYes": "Sposta nel Cestino",
+    "trashNo": "Conserva"
+  },
+  "page": {
+    "given": "Permesso dato",
+    "givenText": "ListSubscribe continua da sola. Puoi chiudere questa scheda.",
+    "refused": "Il permesso non è stato dato",
+    "refusedText": "Torna a ListSubscribe e riprova.",
+    "bad": "Questo link non è valido",
+    "badText": "Torna a ListSubscribe."
+  }
+}

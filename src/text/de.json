@@ -1,0 +1,282 @@
+{
+  "introTitle": "Deine zwei YouTube-Konten in einem Fenster",
+  "introSteps": [
+    [
+      "Ziehen, fertig",
+      "Bring deine Kanäle von einem Konto ins andere. Doch anders überlegt? Mach es rückgängig."
+    ],
+    [
+      "Alles bleibt auf diesem Mac",
+      "Deine Kanalliste und dein Google-Schlüssel liegen auf diesem Computer. Auch wir können sie nicht sehen."
+    ],
+    [
+      "Vier Knöpfe bei Google",
+      "Klicke sie auf den Seiten, die sich öffnen, der Reihe nach an. Einmal pro Konto, etwa drei Minuten."
+    ]
+  ],
+  "introAllow": "Zulassen",
+  "introStart": "Mein erstes Konto verbinden",
+  "introLook": "Erst mal umsehen",
+  "how": "Wie funktioniert das?",
+  "steps": [
+    "Vorbereiten",
+    "Zulassen",
+    "Fertig"
+  ],
+  "whySecond": "Google verlangt das einmal pro Konto. Dafür bekommt jedes Konto seine eigenen Änderungen pro Tag.",
+  "first": "Verbinde dein erstes Konto",
+  "second": "Verbinde dein zweites Konto",
+  "intro": "Einmal pro Konto, etwa drei Minuten. Deine Daten bleiben auf diesem Computer.",
+  "connect": "Mit Google verbinden",
+  "again": "Neu verbinden",
+  "retryLoad": "Noch mal versuchen",
+  "cancel": "Abbrechen",
+  "pageOpen": "Die Google-Seite ist offen",
+  "step1": "Wähle das Konto, das du bei YouTube benutzt",
+  "step2": "Setze das Häkchen, dann klicke auf diesen Knopf",
+  "step3": "Klicke zum Schluss auf diesen Knopf",
+  "waiting": "Sobald die Datei da ist, geht es von selbst weiter.",
+  "pick": "Datei selbst auswählen",
+  "allow": "Gib jetzt deine Erlaubnis",
+  "allowText": "Wähle auf der Seite in deinem Browser dasselbe Konto, setze alle Häkchen und mach weiter. Das ist nur einmal nötig.",
+  "allowChange": "Änderungen erlauben",
+  "allowChangeText": "Damit Kanäle hinzugefügt und entfernt werden können, muss dieses Konto das einmal erlauben. Setze die Häkchen auf der Seite, die sich geöffnet hat.",
+  "privacy": "Datenschutz",
+  "privacyTitle": "Deine Daten bleiben bei dir",
+  "privacyFacts": [
+    [
+      "Dein Google-Passwort",
+      "Du meldest dich in deinem eigenen Browser bei Google an. Die App sieht dein Passwort nie."
+    ],
+    [
+      "Was auf diesem Mac liegt",
+      "Deine Google-Verbindung ist mit einem Schlüssel gesichert, der diesen Mac nie verlässt. Auch deine Backups liegen nur hier."
+    ],
+    [
+      "Deine anderen Passwörter",
+      "Die App schaut sich deine gespeicherten Passwörter nicht an."
+    ],
+    [
+      "Womit sie sich verbindet",
+      "Nur mit Google und YouTube."
+    ],
+    [
+      "Kein Tracking",
+      "Keine Werbung, keine Beobachtung und kein Server von uns."
+    ]
+  ],
+  "opening": "Deine Konten werden geöffnet",
+  "openingText": "Gleich geht es los.",
+  "loading": "Deine Kanäle werden geladen",
+  "enabling": "Nur noch ein Knopf",
+  "enableStep": "Klicke auf der geöffneten Google-Seite auf diesen Knopf",
+  "enableAccount": "Zeigt die Seite einen Fehler, wähle oben rechts dieses Konto",
+  "enableWait": "Nach dem Klick geht es von selbst weiter. Das kann ein, zwei Minuten dauern.",
+  "openAgain": "Seite noch mal öffnen",
+  "openEnable": "YouTube-Zugriff einschalten",
+  "refresh": "Neu laden",
+  "disconnect": "Trennen",
+  "search": "Kanäle suchen",
+  "compare": "Vergleichen",
+  "all": "Alle",
+  "only": "Nur hier",
+  "both": "In beiden",
+  "selectAll": "Alle wählen",
+  "clear": "Auswahl aufheben",
+  "inBoth": "In beiden Konten",
+  "count": {
+    "one": "{n} Kanal",
+    "other": "{n} Kanäle"
+  },
+  "left": {
+    "one": "Heute noch {n} Änderung",
+    "other": "Heute noch {n} Änderungen"
+  },
+  "spends": "Das verbraucht {n}, übrig bleiben {rest}",
+  "spendsNone": "Das verbraucht hier nichts",
+  "cost": "Verbrauchte Änderungen",
+  "undoCost": {
+    "one": "Rückgängig machen verbraucht {n} Änderung.",
+    "other": "Rückgängig machen verbraucht {n} Änderungen."
+  },
+  "todayAt": "heute um {time}",
+  "tomorrowAt": "morgen um {time}",
+  "noneLeft": "Heute nicht genug Änderungen übrig",
+  "renews": "Neue Änderungen: {when}.",
+  "whatLeft": "Was sind Änderungen pro Tag?",
+  "leftTitle": "Jedes Konto hat etwa 200 Änderungen pro Tag",
+  "leftRules": [
+    "Kanal hinzufügen: 1 vom Konto, das ihn bekommt",
+    "Kanal entfernen: 1 vom Konto, das ihn verliert",
+    "Verschieben: 1 von jedem Konto"
+  ],
+  "leftShared": "Diese zwei Konten nutzen dasselbe Google-Projekt. Deshalb teilen sie sich die Änderungen.",
+  "leftSource": "Wie viele es sind, bestimmt Google. Die App zählt nur ihre eigenen Änderungen. Sagt Google früher, dass sie aufgebraucht sind, steht auch hier null.",
+  "leftGoogle": "Zähler von Google öffnen",
+  "noMatch": "Keine passenden Kanäle",
+  "noMatchText": "Lösche die Suche oder wähle „Alle“.",
+  "empty": "Dieses Konto ist leer",
+  "emptyText": "Wähle auf der anderen Seite Kanäle aus. Du siehst hier sofort, wo sie landen.",
+  "hello": "Verbinde deine Konten. Dann siehst du deine Kanäle nebeneinander.",
+  "hint": "Wähle Kanäle aus und zieh sie auf die andere Seite.",
+  "sync": "Beide Konten angleichen",
+  "syncDiff": {
+    "one": "{n} Kanal ist nur in einem Konto.",
+    "other": "{n} Kanäle sind nur in einem Konto."
+  },
+  "syncAsk": {
+    "one": "fehlender Kanal wird hinzugefügt. Danach sind beide Konten gleich, entfernt wird nichts.",
+    "other": "fehlende Kanäle werden hinzugefügt. Danach sind beide Konten gleich, entfernt wird nichts."
+  },
+  "syncGo": "Angleichen",
+  "picked": "ausgewählt",
+  "mode": "Art der Übertragung",
+  "copy": "Kopieren",
+  "move": "Verschieben",
+  "copyGo": "{n} kopieren",
+  "moveGo": "{n} verschieben",
+  "allThere": "Alle schon drüben",
+  "limited": {
+    "one": "Heute reicht es für {n} Kanal. Der Rest ({rest}) bleibt ausgewählt, neue Änderungen: {when}.",
+    "other": "Heute reicht es für {n} Kanäle. Der Rest ({rest}) bleibt ausgewählt, neue Änderungen: {when}."
+  },
+  "stays": "Sie bleiben in beiden Konten.",
+  "leaves": "Sie werden bei {who} entfernt.",
+  "allowWait": "Es fehlt noch deine Erlaubnis bei Google. Danach geht es von selbst los.",
+  "otherBusy": "Dein anderes Konto wird vorbereitet.",
+  "needOther": "Verbinde zum Übertragen dein anderes Konto.",
+  "drop": "Abo beenden",
+  "dropAsk": {
+    "one": "Abo wird bei {who} beendet. Vorher wird ein Backup gespeichert.",
+    "other": "Abos werden bei {who} beendet. Vorher wird ein Backup gespeichert."
+  },
+  "moveAsk": {
+    "one": "Kanal wird bei {to} hinzugefügt und dann bei {from} entfernt. Vorher wird ein Backup gespeichert.",
+    "other": "Kanäle werden bei {to} hinzugefügt und dann bei {from} entfernt. Vorher wird ein Backup gespeichert."
+  },
+  "disconnectAsk": "{who} wird von diesem Computer entfernt und die Erlaubnis bei Google zurückgenommen. Deine Abos bleiben, wie sie sind.",
+  "running": {
+    "copy": "Kopiere",
+    "move": "Verschiebe",
+    "drop": "Beende Abos",
+    "sync": "Gleiche Konten an",
+    "undo": "Mache rückgängig"
+  },
+  "finished": {
+    "copy": {
+      "one": "Kanal kopiert",
+      "other": "Kanäle kopiert"
+    },
+    "move": {
+      "one": "Kanal verschoben",
+      "other": "Kanäle verschoben"
+    },
+    "drop": {
+      "one": "Abo beendet",
+      "other": "Abos beendet"
+    },
+    "sync": {
+      "one": "Kanal hinzugefügt",
+      "other": "Kanäle hinzugefügt"
+    },
+    "undo": {
+      "one": "Kanal wieder wie vorher",
+      "other": "Kanäle wieder wie vorher"
+    }
+  },
+  "paused": "Pausiert",
+  "starting": "Es geht los",
+  "okLast": "{name} erledigt",
+  "pause": "Pause",
+  "resume": "Weiter",
+  "stop": "Stopp",
+  "undo": "Rückgängig",
+  "done": "Fertig",
+  "waitTitle": "Die Änderungen für heute sind aufgebraucht",
+  "waitText": {
+    "one": "{n} Kanal wartet noch. Neue Änderungen: {when}. Es geht von selbst weiter, solange die App offen ist.",
+    "other": "{n} Kanäle warten noch. Neue Änderungen: {when}. Es geht von selbst weiter, solange die App offen ist."
+  },
+  "stuck": {
+    "one": "{n} Kanal hängt fest",
+    "other": "{n} Kanäle hängen fest"
+  },
+  "retry": "Noch mal mit diesen versuchen",
+  "noUndo": "Zum Rückgängigmachen reichen die Änderungen heute nicht, oder ein Konto ist nicht verbunden",
+  "reason": {
+    "channel-gone": "Kanal geschlossen",
+    "no-answer": "YouTube hat nicht geantwortet",
+    "refused": "YouTube hat abgelehnt",
+    "unknown": "Ergebnis unklar"
+  },
+  "blocked": {
+    "signin": "Die Verbindung zu einem Konto ist abgelaufen. Verbinde es neu und mach dann weiter.",
+    "permission": "Das Konto hat Änderungen noch nicht erlaubt. Wenn du weitermachst, öffnet sich die Seite dafür.",
+    "offline": "YouTube ist nicht erreichbar. Sobald die Verbindung wieder da ist, geht es von selbst weiter.",
+    "api-disabled": "Der YouTube-Zugriff ist im Google-Projekt ausgeschaltet. Schalte ihn ein, warte eine Minute und mach dann weiter.",
+    "youtube-limit": "YouTube nimmt gerade keine weiteren Änderungen an. Warte eine Weile und mach dann weiter.",
+    "storage": "Der Fortschritt kann nicht gespeichert werden. Schaffe etwas Platz auf dem Mac und mach dann weiter.",
+    "no-channel": "Ein Konto hat noch keinen YouTube-Kanal. Erstelle mit diesem Konto einen auf youtube.com und mach dann weiter."
+  },
+  "errors": {
+    "file-invalid": "Das ist nicht die Schlüsseldatei von Google. Wähle die Datei, die du über „Download JSON“ bekommen hast.",
+    "file-web-client": "Der Schlüssel ist für eine „Web application“. Wähle auf der Google-Seite „Desktop app“ und lade ihn neu herunter.",
+    "download-blocked": "Die App kann deinen Ordner „Downloads“ nicht lesen. Wähle die Datei selbst aus.",
+    "signin-cancelled": "Du hast keine Erlaubnis gegeben. Versuch es noch mal, wenn du so weit bist.",
+    "signin-timeout": "Die Seite für die Erlaubnis war zu lange offen. Versuch es noch mal.",
+    "signin-failed": "Die Anmeldung bei Google hat nicht geklappt. Versuch es noch mal.",
+    "wrong-google-account": "Das war ein anderes Google-Konto. Wähle das Konto, mit dem du alles eingerichtet hast.",
+    "same-account": "Dieses Konto ist schon auf der anderen Seite. Wähle ein anderes.",
+    "permission-missing": "Ein Häkchen hat gefehlt. Versuch es noch mal und setze alle.",
+    "signin-expired": "Die Verbindung zu Google ist abgelaufen. Verbinde dich neu.",
+    "api-disabled": "Der YouTube-Zugriff ist im Google-Projekt ausgeschaltet. Klicke auf „YouTube-Zugriff einschalten“, der Rest geht von selbst.",
+    "offline": "YouTube ist nicht erreichbar. Prüfe deine Internetverbindung.",
+    "youtube-limit": "Das YouTube-Limit für heute ist erreicht. Versuch es später noch mal.",
+    "youtube-error": "YouTube hat unerwartet geantwortet. Versuch es noch mal.",
+    "storage": "Die Daten auf diesem Mac konnten nicht geöffnet oder gespeichert werden. Prüfe, ob genug Platz frei ist, und verbinde dich dann neu.",
+    "busy": "Warte, bis der laufende Vorgang fertig ist.",
+    "nothing-to-do": "Es gibt nichts zu ändern.",
+    "bad-request": "Das geht gerade nicht.",
+    "no-channel": "Dieses Konto hat noch keinen YouTube-Kanal. Erstelle einen auf youtube.com und versuch es dann noch mal.",
+    "no-allowance": "Für heute sind nicht genug Änderungen übrig."
+  },
+  "foot": "Nicht mit Google oder YouTube verbunden.",
+  "side": {
+    "A": "Linkes Konto",
+    "B": "Rechtes Konto"
+  },
+  "transfer": "Übertragen",
+  "close": "Schließen",
+  "mac": {
+    "about": "Über „ListSubscribe“",
+    "backups": "Backups anzeigen",
+    "hide": "„ListSubscribe“ ausblenden",
+    "hideOthers": "Andere ausblenden",
+    "quit": "„ListSubscribe“ beenden",
+    "edit": "Bearbeiten",
+    "undo": "Widerrufen",
+    "redo": "Wiederholen",
+    "cut": "Ausschneiden",
+    "copy": "Kopieren",
+    "paste": "Einsetzen",
+    "selectAll": "Alles auswählen",
+    "language": "Sprache",
+    "window": "Fenster",
+    "minimize": "Im Dock ablegen",
+    "zoom": "Zoomen",
+    "fullScreen": "Vollbildmodus",
+    "close": "Schließen",
+    "trashTitle": "Heruntergeladene Schlüsseldatei in den Papierkorb legen?",
+    "trashText": "Sie wird nicht mehr gebraucht. Der Schlüssel ist verschlüsselt auf diesem Mac gespeichert.",
+    "trashYes": "In den Papierkorb legen",
+    "trashNo": "Behalten"
+  },
+  "page": {
+    "given": "Erlaubnis erteilt",
+    "givenText": "ListSubscribe macht von selbst weiter. Du kannst diesen Tab schließen.",
+    "refused": "Erlaubnis nicht erteilt",
+    "refusedText": "Geh zurück zu ListSubscribe und versuch es noch mal.",
+    "bad": "Dieser Link ist ungültig",
+    "badText": "Geh zurück zu ListSubscribe."
+  }
+}

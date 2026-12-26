@@ -1,0 +1,282 @@
+{
+  "introTitle": "Je twee YouTube-accounts in één venster",
+  "introSteps": [
+    [
+      "Slepen en klaar",
+      "Zet je kanalen van het ene account over naar het andere. Toch niet? Zet ze gewoon terug."
+    ],
+    [
+      "Alles blijft op deze Mac",
+      "Je kanalenlijst en je Google-sleutel staan op deze computer. Ook wij kunnen ze niet zien."
+    ],
+    [
+      "Vier knoppen bij Google",
+      "Klik er in deze volgorde op, op de pagina’s die opengaan. Eén keer per account, ongeveer drie minuten."
+    ]
+  ],
+  "introAllow": "Toestaan",
+  "introStart": "Mijn eerste account koppelen",
+  "introLook": "Eerst even rondkijken",
+  "how": "Hoe werkt het?",
+  "steps": [
+    "Voorbereiden",
+    "Toestaan",
+    "Klaar"
+  ],
+  "whySecond": "Google vraagt dit één keer per account. Daardoor krijgt elk account zijn eigen wijzigingen per dag.",
+  "first": "Koppel je eerste account",
+  "second": "Koppel je tweede account",
+  "intro": "Eén keer per account, ongeveer drie minuten. Je gegevens blijven op deze computer.",
+  "connect": "Verbind met Google",
+  "again": "Koppel opnieuw",
+  "retryLoad": "Probeer opnieuw",
+  "cancel": "Annuleer",
+  "pageOpen": "De pagina van Google is open",
+  "step1": "Kies het account dat je op YouTube gebruikt",
+  "step2": "Zet het vinkje en klik dan op deze knop",
+  "step3": "Klik als laatste op deze knop",
+  "waiting": "Zodra het bestand er is, gaat het vanzelf verder.",
+  "pick": "Zelf het bestand kiezen",
+  "allow": "Geef nu toestemming",
+  "allowText": "Kies hetzelfde account op de pagina die in je browser is geopend, zet alle vinkjes en ga verder. Dit hoeft maar één keer.",
+  "allowChange": "Sta wijzigingen toe",
+  "allowChangeText": "Om kanalen toe te voegen en te verwijderen, moet dit account dat één keer toestaan. Zet de vinkjes op de pagina die is geopend.",
+  "privacy": "Privacy",
+  "privacyTitle": "Je gegevens blijven bij jou",
+  "privacyFacts": [
+    [
+      "Je Google-wachtwoord",
+      "Je logt in bij Google in je eigen browser. De app ziet je wachtwoord nooit."
+    ],
+    [
+      "Wat op deze Mac staat",
+      "Je koppeling met Google zit op slot met een sleutel die deze Mac nooit verlaat. Ook je reservekopieën staan alleen hier."
+    ],
+    [
+      "Je andere wachtwoorden",
+      "De app kijkt niet naar je bewaarde wachtwoorden."
+    ],
+    [
+      "Waarmee de app verbinding maakt",
+      "Alleen met Google en YouTube."
+    ],
+    [
+      "Je wordt niet gevolgd",
+      "Geen reclame, niemand kijkt mee en we hebben geen eigen server."
+    ]
+  ],
+  "opening": "Je accounts worden geopend",
+  "openingText": "Zo klaar.",
+  "loading": "Je kanalen worden opgehaald",
+  "enabling": "Nog één knop",
+  "enableStep": "Klik op deze knop op de Google-pagina die is geopend",
+  "enableAccount": "Geeft de pagina een fout? Kies dan rechtsboven dit account",
+  "enableWait": "Na je klik gaat het vanzelf verder. Dat kan een paar minuten duren.",
+  "openAgain": "Open de pagina opnieuw",
+  "openEnable": "Zet YouTube-toegang aan",
+  "refresh": "Ververs",
+  "disconnect": "Ontkoppel",
+  "search": "Zoek kanalen",
+  "compare": "Vergelijk",
+  "all": "Alles",
+  "only": "Alleen hier",
+  "both": "In beide",
+  "selectAll": "Kies alles",
+  "clear": "Wis keuze",
+  "inBoth": "In beide accounts",
+  "count": {
+    "one": "{n} kanaal",
+    "other": "{n} kanalen"
+  },
+  "left": {
+    "one": "Vandaag nog {n} wijziging",
+    "other": "Vandaag nog {n} wijzigingen"
+  },
+  "spends": "Dit gebruikt er {n}, dan zijn er nog {rest} over",
+  "spendsNone": "Dit gebruikt hier niets",
+  "cost": "Wijzigingen die dit gebruikt",
+  "undoCost": {
+    "one": "Terugzetten gebruikt {n} wijziging.",
+    "other": "Terugzetten gebruikt {n} wijzigingen."
+  },
+  "todayAt": "vandaag om {time}",
+  "tomorrowAt": "morgen om {time}",
+  "noneLeft": "Vandaag niet genoeg wijzigingen over",
+  "renews": "Nieuwe wijzigingen: {when}.",
+  "whatLeft": "Wat zijn wijzigingen per dag?",
+  "leftTitle": "Elk account krijgt ongeveer 200 wijzigingen per dag",
+  "leftRules": [
+    "Kanaal toevoegen: 1 van het account dat het krijgt",
+    "Kanaal verwijderen: 1 van het account waar het weggaat",
+    "Verplaatsen: 1 van elk account"
+  ],
+  "leftShared": "Deze twee accounts gebruiken hetzelfde Google-project. Daarom delen ze hun wijzigingen.",
+  "leftSource": "Google bepaalt hoeveel je er krijgt. De app telt alleen zijn eigen wijzigingen. Zegt Google eerder dat ze op zijn, dan staat het hier ook op nul.",
+  "leftGoogle": "Open de teller van Google",
+  "noMatch": "Geen kanalen gevonden",
+  "noMatchText": "Wis de zoekopdracht of kies ‘Alles’.",
+  "empty": "Dit account is leeg",
+  "emptyText": "Kies kanalen aan de andere kant. Je ziet hier meteen waar ze terechtkomen.",
+  "hello": "Koppel je accounts. Dan zie je je kanalen naast elkaar.",
+  "hint": "Kies kanalen en sleep ze naar de andere kant.",
+  "sync": "Maak beide gelijk",
+  "syncDiff": {
+    "one": "{n} kanaal staat maar in één account.",
+    "other": "{n} kanalen staan maar in één account."
+  },
+  "syncAsk": {
+    "one": "ontbrekend kanaal wordt toegevoegd. Daarna zijn beide accounts gelijk. Er wordt niets verwijderd.",
+    "other": "ontbrekende kanalen worden toegevoegd. Daarna zijn beide accounts gelijk. Er wordt niets verwijderd."
+  },
+  "syncGo": "Maak gelijk",
+  "picked": "gekozen",
+  "mode": "Manier van overzetten",
+  "copy": "Kopieer",
+  "move": "Verplaats",
+  "copyGo": "Kopieer {n}",
+  "moveGo": "Verplaats {n}",
+  "allThere": "Alles staat er al",
+  "limited": {
+    "one": "Vandaag lukt er nog {n}. De rest ({rest}) blijft gekozen, nieuwe wijzigingen: {when}.",
+    "other": "Vandaag lukken er nog {n}. De rest ({rest}) blijft gekozen, nieuwe wijzigingen: {when}."
+  },
+  "stays": "Ze blijven in beide accounts.",
+  "leaves": "Ze gaan weg bij {who}.",
+  "allowWait": "Wachten op je toestemming bij Google. Daarna begint het vanzelf.",
+  "otherBusy": "Je andere account wordt klaargemaakt.",
+  "needOther": "Koppel je andere account om kanalen over te zetten.",
+  "drop": "Abonnement opzeggen",
+  "dropAsk": {
+    "one": "abonnement wordt opgezegd bij {who}. Eerst wordt een reservekopie bewaard.",
+    "other": "abonnementen worden opgezegd bij {who}. Eerst wordt een reservekopie bewaard."
+  },
+  "moveAsk": {
+    "one": "kanaal wordt toegevoegd bij {to} en daarna verwijderd bij {from}. Eerst wordt een reservekopie bewaard.",
+    "other": "kanalen worden toegevoegd bij {to} en daarna verwijderd bij {from}. Eerst wordt een reservekopie bewaard."
+  },
+  "disconnectAsk": "{who} wordt van deze computer verwijderd en de toestemming bij Google wordt ingetrokken. Je abonnementen blijven zoals ze zijn.",
+  "running": {
+    "copy": "Kopiëren",
+    "move": "Verplaatsen",
+    "drop": "Opzeggen",
+    "sync": "Beide gelijk maken",
+    "undo": "Terugzetten"
+  },
+  "finished": {
+    "copy": {
+      "one": "kanaal gekopieerd",
+      "other": "kanalen gekopieerd"
+    },
+    "move": {
+      "one": "kanaal verplaatst",
+      "other": "kanalen verplaatst"
+    },
+    "drop": {
+      "one": "abonnement opgezegd",
+      "other": "abonnementen opgezegd"
+    },
+    "sync": {
+      "one": "kanaal toegevoegd",
+      "other": "kanalen toegevoegd"
+    },
+    "undo": {
+      "one": "kanaal teruggezet",
+      "other": "kanalen teruggezet"
+    }
+  },
+  "paused": "Gepauzeerd",
+  "starting": "Beginnen",
+  "okLast": "{name} klaar",
+  "pause": "Pauzeer",
+  "resume": "Ga verder",
+  "stop": "Stop",
+  "undo": "Zet terug",
+  "done": "Klaar",
+  "waitTitle": "De wijzigingen van vandaag zijn op",
+  "waitText": {
+    "one": "{n} kanaal wacht nog. Nieuwe wijzigingen: {when}. Het gaat vanzelf verder zolang de app open is.",
+    "other": "{n} kanalen wachten nog. Nieuwe wijzigingen: {when}. Het gaat vanzelf verder zolang de app open is."
+  },
+  "stuck": {
+    "one": "{n} kanaal is niet gelukt",
+    "other": "{n} kanalen zijn niet gelukt"
+  },
+  "retry": "Probeer deze opnieuw",
+  "noUndo": "Je hebt vandaag niet genoeg wijzigingen over om terug te zetten, of een account is niet gekoppeld",
+  "reason": {
+    "channel-gone": "kanaal is opgeheven",
+    "no-answer": "YouTube gaf geen antwoord",
+    "refused": "YouTube weigerde",
+    "unknown": "resultaat onduidelijk"
+  },
+  "blocked": {
+    "signin": "De koppeling met een account is verlopen. Koppel het opnieuw en ga dan verder.",
+    "permission": "Het account heeft nog geen wijzigingen toegestaan. Als je verdergaat, opent de pagina daarvoor.",
+    "offline": "YouTube is niet bereikbaar. Het gaat vanzelf verder als de verbinding terug is.",
+    "api-disabled": "YouTube-toegang staat uit in het Google-project. Zet die aan, wacht een minuut en ga verder.",
+    "youtube-limit": "YouTube accepteert nu even geen wijzigingen meer. Wacht een tijdje en ga dan verder.",
+    "storage": "De voortgang kan niet worden bewaard. Maak wat ruimte vrij op je Mac en ga dan verder.",
+    "no-channel": "Eén account heeft nog geen YouTube-kanaal. Maak er met dat account een op youtube.com en ga dan verder."
+  },
+  "errors": {
+    "file-invalid": "Dit is niet het sleutelbestand van Google. Kies het bestand dat je kreeg via ‘Download JSON’.",
+    "file-web-client": "De sleutel is een ‘Web application’. Kies ‘Desktop app’ op de pagina van Google en download opnieuw.",
+    "download-blocked": "De app kan je map Downloads niet lezen. Kies het bestand zelf.",
+    "signin-cancelled": "Je hebt geen toestemming gegeven. Probeer het opnieuw als je zover bent.",
+    "signin-timeout": "De pagina voor toestemming stond te lang open. Probeer het opnieuw.",
+    "signin-failed": "Inloggen bij Google is niet gelukt. Probeer het opnieuw.",
+    "wrong-google-account": "Je koos een ander Google-account. Kies het account waarmee je alles hebt ingesteld.",
+    "same-account": "Dit account staat al aan de andere kant. Kies een ander account.",
+    "permission-missing": "Er ontbrak een vinkje. Probeer het opnieuw en zet ze allemaal.",
+    "signin-expired": "De koppeling met Google is verlopen. Koppel opnieuw.",
+    "api-disabled": "YouTube-toegang staat uit in het Google-project. Klik op ‘Zet YouTube-toegang aan’, de rest gaat vanzelf.",
+    "offline": "YouTube is niet bereikbaar. Controleer je internetverbinding.",
+    "youtube-limit": "De limiet van YouTube voor vandaag is bereikt. Probeer het later opnieuw.",
+    "youtube-error": "YouTube gaf een onverwacht antwoord. Probeer het opnieuw.",
+    "storage": "De gegevens op deze Mac konden niet worden geopend of bewaard. Controleer of er genoeg ruimte vrij is en koppel dan opnieuw.",
+    "busy": "Wacht tot de huidige taak klaar is.",
+    "nothing-to-do": "Er is niets te wijzigen.",
+    "bad-request": "Dat kan nu even niet.",
+    "no-channel": "Dit account heeft nog geen YouTube-kanaal. Maak er een op youtube.com en probeer het dan opnieuw.",
+    "no-allowance": "Je hebt vandaag niet genoeg wijzigingen over."
+  },
+  "foot": "Niet verbonden aan Google of YouTube.",
+  "side": {
+    "A": "Linkeraccount",
+    "B": "Rechteraccount"
+  },
+  "transfer": "Overzetten",
+  "close": "Sluit",
+  "mac": {
+    "about": "Over ListSubscribe",
+    "backups": "Toon reservekopieën",
+    "hide": "Verberg ListSubscribe",
+    "hideOthers": "Verberg andere",
+    "quit": "Stop ListSubscribe",
+    "edit": "Wijzig",
+    "undo": "Herstel",
+    "redo": "Opnieuw",
+    "cut": "Knip",
+    "copy": "Kopieer",
+    "paste": "Plak",
+    "selectAll": "Selecteer alles",
+    "language": "Taal",
+    "window": "Venster",
+    "minimize": "Minimaliseer",
+    "zoom": "Vergroot/verklein",
+    "fullScreen": "Schakel schermvullende weergave in",
+    "close": "Sluit",
+    "trashTitle": "Het gedownloade sleutelbestand naar de prullenmand verplaatsen?",
+    "trashText": "Je hebt het niet meer nodig. De sleutel is versleuteld bewaard op deze Mac.",
+    "trashYes": "Verplaats naar prullenmand",
+    "trashNo": "Bewaar"
+  },
+  "page": {
+    "given": "Toestemming gegeven",
+    "givenText": "ListSubscribe gaat vanzelf verder. Je kunt dit tabblad sluiten.",
+    "refused": "Geen toestemming gegeven",
+    "refusedText": "Ga terug naar ListSubscribe en probeer het opnieuw.",
+    "bad": "Deze link is niet geldig",
+    "badText": "Ga terug naar ListSubscribe."
+  }
+}

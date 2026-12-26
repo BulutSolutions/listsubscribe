@@ -1,0 +1,7 @@
+# Security contact for ListSubscribe
+# https://securitytxt.org/
+
+Contact: mailto:support@bulutsolutions.com
+Expires: 2027-02-03T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://listsubscribe.com/.well-known/security.txt
