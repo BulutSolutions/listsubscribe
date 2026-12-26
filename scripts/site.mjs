@@ -16,7 +16,7 @@ const facts = { version, size: `${(file.length / 1e6).toFixed(1)} MB`, sha256: c
 
 await build({ entryPoints: ['src/renderer/app.ts', 'src/renderer/style.css'], bundle: true, minify: true, outdir: `${out}/demo`, target: ['es2022', 'safari16', 'chrome111', 'firefox113'], format: 'iife', loader: { '.woff2': 'file' }, assetNames: 'fonts/[name]', logLevel: 'warning' })
 const page = await readFile('src/renderer/index.html', 'utf8')
-await writeFile(`${out}/demo/index.html`, page.replace('<title>', '<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width"><title>').replace('<script src="app.js">', '<script src="demo.js"></script><script src="app.js">'))
+await writeFile(`${out}/demo/index.html`, page.replace('<title>', '<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width"><title>').replace('<script src="app.js">', '<script src="/demo/demo.js"></script><script src="/demo/app.js">').replace('href="style.css"', 'href="/demo/style.css"'))
 await copyFile('site/demo.js', `${out}/demo/demo.js`)
 for (const name of ['gabarito-latin-700', 'gabarito-latin-800', 'figtree-latin-400', 'figtree-latin-600']) await cp(`node_modules/@fontsource/${name.split('-')[0]}/files/${name}-normal.woff2`, `${out}/fonts/${name}-normal.woff2`)
 for (const name of ['site.css', 'site.js', 'icon.svg', 'crossing.mp4', 'crossing.jpg', 'share.png']) await copyFile(`site/${name}`, `${out}/${name}`).catch(() => console.log(`Missing: site/${name}`))
